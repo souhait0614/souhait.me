@@ -24,17 +24,9 @@ jobs:
       - name: Prepare
         id: prepare
         env:
-          event_name: ${{ github.event_name }}
-          pr_number: ${{ github.event.pull_request.number }}
           default_ref: ${{ github.ref }}
         run: |
-          if [[ "$event_name" == 'pull_request_target' ]]; then
-            if [[ -z "$pr_number" ]]; then
-              exit 1
-            fi
-            specify_ref="refs/pull/${pr_number}/merge"
-          fi
-          echo "ref=${specify_ref:-$default_ref}" >> $GITHUB_OUTPUT
+          echo "ref=${default_ref}" >> $GITHUB_OUTPUT
 
       - name: Checkout
         id: checkout
