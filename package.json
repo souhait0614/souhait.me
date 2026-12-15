@@ -21,7 +21,7 @@
     "tailwind-variants": "4.1.0"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "5.20261208.1",
+    "@cloudflare/workers-types": "5.20261210.1",
     "@hono/vite-build": "1.13.0",
     "@hono/vite-dev-server": "0.26.1",
     "@stylistic/stylelint-config": "6.1.0",
@@ -47,7 +47,7 @@
     "type-fest": "6.0.3",
     "typescript": "6.0.3",
     "vite": "8.4.2",
-    "wrangler": "4.172.1"
+    "wrangler": "4.173.1"
   },
   "packageManager": "pnpm@12.29.0"
 }
