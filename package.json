@@ -15,8 +15,8 @@
   },
   "private": true,
   "dependencies": {
-    "hono": "4.13.24",
-    "honox": "0.1.63",
+    "hono": "4.13.27",
+    "honox": "0.1.64",
     "tailwind-merge": "3.7.3",
     "tailwind-variants": "4.1.0"
   },
