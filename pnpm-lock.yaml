@@ -186,11 +186,11 @@ importers:
   .:
     dependencies:
       hono:
-        specifier: 4.13.24
-        version: 4.13.24
+        specifier: 4.13.27
+        version: 4.13.27
       honox:
-        specifier: 0.1.63
-        version: 0.1.63(hono@4.13.24)(miniflare@5.20261208.1(@types/node@26.6.12))(supports-color@11.0.0)(wrangler@4.173.1(@types/node@26.6.12))
+        specifier: 0.1.64
+        version: 0.1.64(hono@4.13.27)(miniflare@5.20261208.1(@types/node@26.6.12))(supports-color@11.0.0)(wrangler@4.173.1(@types/node@26.6.12))
       tailwind-merge:
         specifier: 3.7.3
         version: 3.7.3
@@ -203,10 +203,10 @@ importers:
         version: 5.20261210.1
       '@hono/vite-build':
         specifier: 1.13.0
-        version: 1.13.0(hono@4.13.24)
+        version: 1.13.0(hono@4.13.27)
       '@hono/vite-dev-server':
         specifier: 0.26.1
-        version: 0.26.1(hono@4.13.24)(miniflare@5.20261208.1(@types/node@26.6.12))(wrangler@4.173.1(@types/node@26.6.12))
+        version: 0.26.1(hono@4.13.27)(miniflare@5.20261208.1(@types/node@26.6.12))(wrangler@4.173.1(@types/node@26.6.12))
       '@stylistic/stylelint-config':
         specifier: 6.1.0
         version: 6.1.0(stylelint@18.2.0)
@@ -2257,12 +2257,12 @@ packages:
   hermes-parser@0.25.1:
     resolution: {integrity: sha512-6pEjquH3rqaI6cYAXYPcz9MS4rY6R4ngRgrgfDshRptUZIc3lw0MCIJIGDj9++mfySOuPTHB4nrSW99BCvOPIA==}
 
-  hono@4.13.24:
-    resolution: {integrity: sha512-p981GJXImXdtToFBi2P9SiopUeDDqGiFYj/J29F0bNw9QiiTS/pyU5MwA2VhJCOdg0BD9rCamVrxVSv23PxPeg==}
+  hono@4.13.27:
+    resolution: {integrity: sha512-5C6wX4P3eIpQpE7bLNu5ED904q9OrKPP4DkXBlu/PAW20332ttTi/bbZF9j5PC60g7jkSxe6BOzkB6XLciq2mQ==}
     engines: {node: '>=16.9.0'}
 
-  honox@0.1.63:
-    resolution: {integrity: sha512-lWxCkD5f6/FvrNkRPvNXU0uYxGrnnYGMd8jo3TWkbexmOh7ugKTxt94r4A3mDZEQpqm+AIQxOLBbRS5NBPzFLg==}
+  honox@0.1.64:
+    resolution: {integrity: sha512-EbcXUouWTnxld3TK2u0bRwM6uW14xVzDUSPlbihy3TGHZPbRCrz5Xv6NXDN9KIL7GqAd6uZ5TVYHLFenqpsF5A==}
     engines: {node: '>=18.14.1'}
     peerDependencies:
       hono: '>=4.* || ^5.0.0-0'
@@ -3660,27 +3660,27 @@ snapshots:
       '@eslint/core': 0.17.0
       levn: 0.4.1
 
-  '@hono/node-server@1.19.19(hono@4.13.24)':
+  '@hono/node-server@1.19.19(hono@4.13.27)':
     dependencies:
-      hono: 4.13.24
+      hono: 4.13.27
 
-  '@hono/vite-build@1.13.0(hono@4.13.24)':
+  '@hono/vite-build@1.13.0(hono@4.13.27)':
     dependencies:
-      hono: 4.13.24
+      hono: 4.13.27
 
-  '@hono/vite-dev-server@0.25.3(hono@4.13.24)(miniflare@5.20261208.1(@types/node@26.6.12))(wrangler@4.173.1(@types/node@26.6.12))':
+  '@hono/vite-dev-server@0.25.3(hono@4.13.27)(miniflare@5.20261208.1(@types/node@26.6.12))(wrangler@4.173.1(@types/node@26.6.12))':
     dependencies:
-      '@hono/node-server': 1.19.19(hono@4.13.24)
-      hono: 4.13.24
+      '@hono/node-server': 1.19.19(hono@4.13.27)
+      hono: 4.13.27
       minimatch: 9.0.9
     optionalDependencies:
       miniflare: 5.20261208.1(@types/node@26.6.12)
       wrangler: 4.173.1(@types/node@26.6.12)
 
-  '@hono/vite-dev-server@0.26.1(hono@4.13.24)(miniflare@5.20261208.1(@types/node@26.6.12))(wrangler@4.173.1(@types/node@26.6.12))':
+  '@hono/vite-dev-server@0.26.1(hono@4.13.27)(miniflare@5.20261208.1(@types/node@26.6.12))(wrangler@4.173.1(@types/node@26.6.12))':
     dependencies:
-      '@hono/node-server': 1.19.19(hono@4.13.24)
-      hono: 4.13.24
+      '@hono/node-server': 1.19.19(hono@4.13.27)
+      hono: 4.13.27
       minimatch: 9.0.9
     optionalDependencies:
       miniflare: 5.20261208.1(@types/node@26.6.12)
@@ -5322,16 +5322,16 @@ snapshots:
     dependencies:
       hermes-estree: 0.25.1
 
-  hono@4.13.24: {}
+  hono@4.13.27: {}
 
-  honox@0.1.63(hono@4.13.24)(miniflare@5.20261208.1(@types/node@26.6.12))(supports-color@11.0.0)(wrangler@4.173.1(@types/node@26.6.12)):
+  honox@0.1.64(hono@4.13.27)(miniflare@5.20261208.1(@types/node@26.6.12))(supports-color@11.0.0)(wrangler@4.173.1(@types/node@26.6.12)):
     dependencies:
       '@babel/generator': 7.29.1
       '@babel/parser': 7.29.3
       '@babel/traverse': 7.29.0(supports-color@11.0.0)
       '@babel/types': 7.29.0
-      '@hono/vite-dev-server': 0.25.3(hono@4.13.24)(miniflare@5.20261208.1(@types/node@26.6.12))(wrangler@4.173.1(@types/node@26.6.12))
-      hono: 4.13.24
+      '@hono/vite-dev-server': 0.25.3(hono@4.13.27)(miniflare@5.20261208.1(@types/node@26.6.12))(wrangler@4.173.1(@types/node@26.6.12))
+      hono: 4.13.27
       jsonc-parser: 3.3.1
       precinct: 12.2.0(supports-color@11.0.0)
     optionalDependencies:
