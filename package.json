@@ -21,7 +21,7 @@
     "tailwind-variants": "4.1.0"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "5.20261210.1",
+    "@cloudflare/workers-types": "5.20261217.1",
     "@hono/vite-build": "1.13.0",
     "@hono/vite-dev-server": "0.26.1",
     "@stylistic/stylelint-config": "6.1.0",
@@ -29,7 +29,7 @@
     "@taiyme/eslint-config": "1.0.1",
     "@taiyme/vite-plugin-jsx-prune-classname": "0.0.3",
     "@types/node": "26.6.12",
-    "@typescript-eslint/parser": "8.75.0",
+    "@typescript-eslint/parser": "8.76.0",
     "concurrently": "10.1.0",
     "eslint": "9.39.5",
     "eslint-config-flat-gitignore": "2.4.0",
@@ -43,11 +43,11 @@
     "stylelint-config-recommended": "19.1.0",
     "stylelint-config-tailwindcss": "1.0.1",
     "tailwindcss": "4.3.5",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "type-fest": "6.0.3",
     "typescript": "6.0.3",
-    "vite": "8.4.2",
-    "wrangler": "4.173.1"
+    "vite": "8.4.4",
+    "wrangler": "4.176.0"
   },
   "packageManager": "pnpm@12.30.1"
 }
