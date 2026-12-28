@@ -186,27 +186,27 @@ importers:
   .:
     dependencies:
       hono:
-        specifier: 4.13.27
-        version: 4.13.27
+        specifier: 4.13.28
+        version: 4.13.28
       honox:
         specifier: 0.1.64
-        version: 0.1.64(hono@4.13.27)(miniflare@5.20261216.0(@types/node@26.6.12))(supports-color@11.0.0)(wrangler@4.176.0(@types/node@26.6.12))
+        version: 0.1.64(hono@4.13.28)(miniflare@5.20261216.0(@types/node@26.6.12))(supports-color@11.0.0)(wrangler@4.176.0(@types/node@26.6.12))
       tailwind-merge:
         specifier: 3.7.3
         version: 3.7.3
       tailwind-variants:
-        specifier: 4.1.0
-        version: 4.1.0
+        specifier: 4.2.0
+        version: 4.2.0
     devDependencies:
       '@cloudflare/workers-types':
         specifier: 5.20261217.1
         version: 5.20261217.1
       '@hono/vite-build':
         specifier: 1.13.0
-        version: 1.13.0(hono@4.13.27)
+        version: 1.13.0(hono@4.13.28)
       '@hono/vite-dev-server':
         specifier: 0.26.1
-        version: 0.26.1(hono@4.13.27)(miniflare@5.20261216.0(@types/node@26.6.12))(wrangler@4.176.0(@types/node@26.6.12))
+        version: 0.26.1(hono@4.13.28)(miniflare@5.20261216.0(@types/node@26.6.12))(wrangler@4.176.0(@types/node@26.6.12))
       '@stylistic/stylelint-config':
         specifier: 6.1.0
         version: 6.1.0(stylelint@18.2.0)
@@ -2223,8 +2223,8 @@ packages:
   hermes-parser@0.25.1:
     resolution: {integrity: sha512-6pEjquH3rqaI6cYAXYPcz9MS4rY6R4ngRgrgfDshRptUZIc3lw0MCIJIGDj9++mfySOuPTHB4nrSW99BCvOPIA==}
 
-  hono@4.13.27:
-    resolution: {integrity: sha512-5C6wX4P3eIpQpE7bLNu5ED904q9OrKPP4DkXBlu/PAW20332ttTi/bbZF9j5PC60g7jkSxe6BOzkB6XLciq2mQ==}
+  hono@4.13.28:
+    resolution: {integrity: sha512-LasKPaq2ZPkVTAOZj374th7lD1UXJx3Pl6dBmGzMi1KAoLd9JIiRABP8mlA3oKKF5JQmVD3EtBMUjVY6CtCwtw==}
     engines: {node: '>=16.9.0'}
 
   honox@0.1.64:
@@ -2990,8 +2990,8 @@ packages:
   tailwind-merge@3.7.3:
     resolution: {integrity: sha512-mso1nJGehpi+6B8vjy21KqSBRiH07O2gTohSaf7TjbNTYRtT8CHqKJ+6IykDEhfE8e1UpKX7Cx5WjL3QI7jbrQ==}
 
-  tailwind-variants@4.1.0:
-    resolution: {integrity: sha512-oAYpaB3eFFpitkhcaVD+q9Q+evW2L2AHC6uNuIMHqa8WZGVi17OanN4j5d1l99fGDYBWq9LYg0ew/458XVXWlQ==}
+  tailwind-variants@4.2.0:
+    resolution: {integrity: sha512-t646tNEgcAzcn948eHKcWnNAOxxVW5mWZLMPw4R/KT3g5vqaWYXpPHw+7f+Owntxq4X4PZ5TCP2VnjylMynXsA==}
     engines: {node: '>=16.9.x', pnpm: '>=7.x'}
 
   tailwindcss@4.3.5:
@@ -3626,27 +3626,27 @@ snapshots:
       '@eslint/core': 0.17.0
       levn: 0.4.1
 
-  '@hono/node-server@1.19.20(hono@4.13.27)':
+  '@hono/node-server@1.19.20(hono@4.13.28)':
     dependencies:
-      hono: 4.13.27
+      hono: 4.13.28
 
-  '@hono/vite-build@1.13.0(hono@4.13.27)':
+  '@hono/vite-build@1.13.0(hono@4.13.28)':
     dependencies:
-      hono: 4.13.27
+      hono: 4.13.28
 
-  '@hono/vite-dev-server@0.25.3(hono@4.13.27)(miniflare@5.20261216.0(@types/node@26.6.12))(wrangler@4.176.0(@types/node@26.6.12))':
+  '@hono/vite-dev-server@0.25.3(hono@4.13.28)(miniflare@5.20261216.0(@types/node@26.6.12))(wrangler@4.176.0(@types/node@26.6.12))':
     dependencies:
-      '@hono/node-server': 1.19.20(hono@4.13.27)
-      hono: 4.13.27
+      '@hono/node-server': 1.19.20(hono@4.13.28)
+      hono: 4.13.28
       minimatch: 9.0.9
     optionalDependencies:
       miniflare: 5.20261216.0(@types/node@26.6.12)
       wrangler: 4.176.0(@types/node@26.6.12)
 
-  '@hono/vite-dev-server@0.26.1(hono@4.13.27)(miniflare@5.20261216.0(@types/node@26.6.12))(wrangler@4.176.0(@types/node@26.6.12))':
+  '@hono/vite-dev-server@0.26.1(hono@4.13.28)(miniflare@5.20261216.0(@types/node@26.6.12))(wrangler@4.176.0(@types/node@26.6.12))':
     dependencies:
-      '@hono/node-server': 1.19.20(hono@4.13.27)
-      hono: 4.13.27
+      '@hono/node-server': 1.19.20(hono@4.13.28)
+      hono: 4.13.28
       minimatch: 9.0.9
     optionalDependencies:
       miniflare: 5.20261216.0(@types/node@26.6.12)
@@ -5249,16 +5249,16 @@ snapshots:
     dependencies:
       hermes-estree: 0.25.1
 
-  hono@4.13.27: {}
+  hono@4.13.28: {}
 
-  honox@0.1.64(hono@4.13.27)(miniflare@5.20261216.0(@types/node@26.6.12))(supports-color@11.0.0)(wrangler@4.176.0(@types/node@26.6.12)):
+  honox@0.1.64(hono@4.13.28)(miniflare@5.20261216.0(@types/node@26.6.12))(supports-color@11.0.0)(wrangler@4.176.0(@types/node@26.6.12)):
     dependencies:
       '@babel/generator': 7.29.1
       '@babel/parser': 7.29.3
       '@babel/traverse': 7.29.0(supports-color@11.0.0)
       '@babel/types': 7.29.0
-      '@hono/vite-dev-server': 0.25.3(hono@4.13.27)(miniflare@5.20261216.0(@types/node@26.6.12))(wrangler@4.176.0(@types/node@26.6.12))
-      hono: 4.13.27
+      '@hono/vite-dev-server': 0.25.3(hono@4.13.28)(miniflare@5.20261216.0(@types/node@26.6.12))(wrangler@4.176.0(@types/node@26.6.12))
+      hono: 4.13.28
       jsonc-parser: 3.3.1
       precinct: 12.2.0(supports-color@11.0.0)
     optionalDependencies:
@@ -6123,7 +6123,7 @@ snapshots:
 
   tailwind-merge@3.7.3: {}
 
-  tailwind-variants@4.1.0: {}
+  tailwind-variants@4.2.0: {}
 
   tailwindcss@4.3.5: {}
 
