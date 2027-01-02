@@ -15,13 +15,13 @@
   },
   "private": true,
   "dependencies": {
-    "hono": "4.13.24",
-    "honox": "0.1.63",
+    "hono": "5.0.6",
+    "honox": "0.1.64",
     "tailwind-merge": "3.7.3",
-    "tailwind-variants": "4.1.0"
+    "tailwind-variants": "4.2.0"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "5.20261210.1",
+    "@cloudflare/workers-types": "5.20261223.1",
     "@hono/vite-build": "1.13.0",
     "@hono/vite-dev-server": "0.26.1",
     "@stylistic/stylelint-config": "6.1.0",
@@ -29,25 +29,25 @@
     "@taiyme/eslint-config": "1.0.1",
     "@taiyme/vite-plugin-jsx-prune-classname": "0.0.3",
     "@types/node": "26.6.12",
-    "@typescript-eslint/parser": "8.75.0",
+    "@typescript-eslint/parser": "8.77.0",
     "concurrently": "10.1.0",
     "eslint": "10.17.0",
     "eslint-config-flat-gitignore": "2.4.0",
     "eslint-plugin-better-tailwindcss": "4.12.0",
-    "globals": "17.15.0",
+    "globals": "17.15.1",
     "jiti": "2.7.0",
     "kiso.css": "1.2.5",
     "sharp": "0.35.6",
-    "stylelint": "18.2.0",
+    "stylelint": "18.3.0",
     "stylelint-config-recess-order": "7.10.2",
     "stylelint-config-recommended": "19.1.0",
     "stylelint-config-tailwindcss": "1.0.1",
     "tailwindcss": "4.3.5",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "type-fest": "6.0.3",
     "typescript": "6.0.3",
-    "vite": "8.4.2",
-    "wrangler": "4.173.1"
+    "vite": "8.4.6",
+    "wrangler": "4.177.0"
   },
-  "packageManager": "pnpm@12.29.0"
+  "packageManager": "pnpm@12.31.0"
 }
